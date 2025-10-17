@@ -1,3 +1,4 @@
+//PALINDROMA
 /**
  *
  * @param {sting} word
@@ -12,4 +13,18 @@ function palindrome(word) {
     }
   }
   return "La parola " + word + " è palindroma";
+}
+
+//PARI E DISPARI
+
+function inserimentoCorretto(sceltaUtente, numUtente) {
+  const sceltaCorretta = sceltaUtente === "pari" || sceltaUtente === "dispari";
+  const numCorretto = numUtente >= 1 && numUtente <= 6;
+  return sceltaCorretta && numCorretto;
+}
+
+function numRandom() {
+  const min = 1;
+  const max = 6;
+  return Math.floor(Math.random() * (max - min + 1)) + min;
 }
