@@ -1,11 +1,10 @@
-/*
 //PALINDROMA
 //Inserimento della parola dall'utente
 const word = prompt("Inserire la parola da controllare").toLocaleLowerCase();
 
 //Stampo il risultato della funzione palindrome scritta da me
 console.log(palindrome(word));
-*/
+
 //PARI E DISPARI
 const sceltaUtente = prompt(
   "Pari o dispari, qual'è la tua scelta?"
